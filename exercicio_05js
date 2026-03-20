@@ -1,0 +1,10 @@
+function parImp(){
+    let numero = Numer(prompt("Digite um numero:"));
+
+    if(numero % 2 == 0){
+        numero += 1
+    }else {
+        numero += ''
+    }
+    alert ("Resultado: " + numero);
+}
