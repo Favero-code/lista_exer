@@ -1,0 +1,14 @@
+function picoles(){
+    let codigo = prompt("Digite o código do picolé:");
+
+    switch(codigo){
+        case "a" :
+            console.log("Chocolate - R$: 1,05")
+            break;
+        case "b" :
+            console.log("Morango - R$4,50")
+            break
+        case "c" :
+            console.log("Creme")
+    }
+}
