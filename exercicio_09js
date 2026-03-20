@@ -1,0 +1,4 @@
+function ordemNum2() {
+    let a = Number(prompt("Digite o primeiro numero"));
+    let b = Number(prompt ("Digite"))
+}
