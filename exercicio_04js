@@ -1,0 +1,11 @@
+function inverte(){
+    let numero = [];
+    for ( let i = 0; i<4; i++){
+        numero.push(Number(prompt ("Digite um numero:")));
+    }
+    numeros.sort((a , b) => b - a)
+
+    alert("ordem decrescente")
+
+    //1 , 5 , 9 , 3
+}
